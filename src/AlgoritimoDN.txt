@@ -1,0 +1,21 @@
+Descrição narrativa;
+
+Realize a leitura de 10 idades ao final mostre:
+A) Soma
+B) Média
+C) Quantidade acima da Média
+D) Mais Novo
+E) Mais Velho
+
+<--- Passos --->
+1.Primeiro = Diga a todas as 10 idades;
+2.Segundo = Anote a todas as idades no papel;
+3.Terceiro = Guardar as idades para utilizar mais tarde;
+4.Quarto = Faça uma soma de todas as idades guardadas de 1 ao 10 ;
+5.Quinto = Agora faça a média de todas as 10 idades guardadas ;
+6.Sexto = Depois de fazer média das 10 veja todas idades que estão acima da média e anote ;
+7.Setimo = Veja entre todas as idades quais entre as 10 em relação a média são as mais novas (Os Numeros mais baixos) ;
+8.Oitavo = Veja entre todas as idades quais entre as 10 em relação a média são as mais velhas (Os Numeros mais altos) ;
+9.Nove = 
+<---------------------------------------------------------------------------------------------------------------------->
+ 

@@ -1,0 +1,12 @@
+Descrição narrativa;
+
+dizer se um aluno vai passar na materia lp no ano :
+1.Não ter três D no ano;
+2.Não ter muitas ocorrencias;
+3.Não bagunçar na sala de aula;
+4.Não fautar muito; 
+5.Não jingar o professor;
+6.ter boas notas no ano;
+7.Não ter  ocorrencias;
+8.Ter um corpotamento bom sala de aula;
+9.Ser presente em aula muito; 
